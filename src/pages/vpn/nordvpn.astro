@@ -1,0 +1,127 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const pageTitle = 'NordVPN 中国用户指南：数字游民出国工作不断网';
+const pageDesc = 'NordVPN for digital nomads: 10 devices on one account, obfuscated servers, audited no-logs. How Chinese users download the app, which plan to pick (Basic), and current pricing.';
+
+const pageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": pageTitle,
+  "description": pageDesc,
+  "mainEntity": {
+    "@type": "Article",
+    "headline": pageTitle,
+    "about": { "@type": "Product", "name": "NordVPN" }
+  }
+};
+
+const nordvpnLink = 'https://go.nordvpn.net/aff_c?offer_id=15&aff_id=162492';
+const nordpassLink = 'https://go.nordpass.io/aff_c?offer_id=17&aff_id=162492';
+---
+
+<Layout title={pageTitle} description={pageDesc} schema={pageSchema}>
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <!-- Breadcrumbs -->
+    <nav class="flex text-xs text-slate-500 mb-6 space-x-2">
+      <a href="/" class="hover:text-blue-600">Home</a>
+      <span>/</span>
+      <span class="text-slate-800 font-semibold">VPN</span>
+      <span>/</span>
+      <span class="text-slate-800 font-semibold">NordVPN</span>
+    </nav>
+
+    <!-- Header -->
+    <div class="mb-10">
+      <h1 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight leading-tight">
+        NordVPN 中国用户指南：数字游民出国工作不断网
+      </h1>
+      <p class="text-sm text-slate-400 mt-3">NomadMatrix review • Prices checked December 2026 — promos change often, confirm current pricing on NordVPN's site before you buy.</p>
+      <p class="text-base text-slate-700 leading-relaxed mt-5">
+        If you work from cafés, coworking spaces, and airports, your VPN is part of your office. NordVPN is the one we recommend first for nomads: it covers up to 10 devices on one account — laptop, phone, and tablet, with room to spare — and it works on the networks nomads actually use, including ones that try to block VPNs.
+      </p>
+    </div>
+
+    <!-- CTA box -->
+    <div class="bg-blue-600 rounded-3xl p-6 sm:p-8 mb-10 text-white shadow-sm">
+      <p class="text-lg font-bold">使用本文链接购买 NordVPN</p>
+      <p class="text-sm text-blue-100 mt-2 leading-relaxed">通过本文链接下单可享受官网当前最大优惠力度：最高节省 74%+3 个月免费（以官网页面为准，促销经常变动）。All plans come with a 30-day money-back guarantee.</p>
+      <a href={nordvpnLink} rel="noopener sponsored" class="inline-block mt-5 bg-white text-blue-700 font-bold text-sm sm:text-base px-6 py-3 rounded-full hover:bg-blue-50">使用本文链接购买 NordVPN →</a>
+    </div>
+
+    <!-- Before downloading -->
+    <div class="prose prose-slate max-w-none mb-10">
+      <h2 class="text-2xl font-bold text-slate-900">中国用户下载 App 之前（按步骤操作）</h2>
+      <ol class="list-decimal pl-6 space-y-2 text-slate-700 leading-relaxed">
+        <li>先连接 VPN，再登录 App Store——在没有 VPN 的情况下，App Store 可能打不开或搜不到 NordVPN。</li>
+        <li>在 App Store 搜索 NordVPN，下载官方 App（认准开发商 Nord Security）。</li>
+        <li>打开 App，用邮箱注册或登录账号，即可开始使用。</li>
+      </ol>
+    </div>
+
+    <!-- What matters -->
+    <div class="prose prose-slate max-w-none mb-10">
+      <h2 class="text-2xl font-bold text-slate-900">What matters for nomads</h2>
+      <ul class="space-y-4 text-slate-700 leading-relaxed">
+        <li><strong class="text-slate-900">10 devices at once.</strong> One subscription covers your laptop, phone, tablet, and a spare — no choosing which device goes unprotected.</li>
+        <li><strong class="text-slate-900">Public Wi-Fi protection.</strong> Threat Protection blocks malicious sites and trackers on open networks; the kill switch cuts your connection if the VPN drops, so a café Wi-Fi hiccup doesn't expose your traffic.</li>
+        <li><strong class="text-slate-900">Works where VPNs are blocked.</strong> Obfuscated servers and the NordWhisper protocol are built for networks that try to detect and block VPN traffic — common on corporate, campus, and some hotel networks.</li>
+        <li><strong class="text-slate-900">A big server network.</strong> Thousands of servers in around 140 countries, so there's usually a fast server near wherever you've landed — and you can reach home-country services (banking, work tools) from abroad.</li>
+        <li><strong class="text-slate-900">No-logs, independently audited.</strong> The no-logs policy has been audited multiple times by independent firms.</li>
+      </ul>
+    </div>
+
+    <!-- Plans -->
+    <div class="mb-10">
+      <h2 class="text-2xl font-bold text-slate-900 mb-4">Plans</h2>
+      <p class="text-sm text-slate-500 mb-4">Check current pricing on NordVPN's site before you buy — promos change often. Prices below are from December 2026.</p>
+      <div class="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm">
+        <div class="divide-y divide-slate-100 text-sm">
+          <div class="p-5 sm:p-6">
+            <p class="font-bold text-slate-900">Basic — 推荐套餐</p>
+            <p class="text-slate-700 leading-relaxed mt-1">The full VPN, from about $3.49/month on a 2-year plan ($14.99 month-to-month). For most nomads this is the right pick: complete VPN protection at the lowest price.</p>
+          </div>
+          <div class="p-5 sm:p-6 bg-slate-50/50">
+            <p class="font-bold text-slate-900">Complete</p>
+            <p class="text-slate-700 leading-relaxed mt-1">Adds next-generation antivirus, the NordPass password manager, and 1 TB encrypted cloud storage. From about $4.49/month on a 2-year plan.</p>
+          </div>
+          <div class="p-5 sm:p-6">
+            <p class="font-bold text-slate-900">Complete Max</p>
+            <p class="text-slate-700 leading-relaxed mt-1">Adds identity-theft protection and credit monitoring on top of Complete. From about $7.49/month on a 2-year plan.</p>
+          </div>
+        </div>
+      </div>
+      <p class="text-sm text-slate-600 mt-4">Current offer on NordVPN's site: <strong class="text-slate-900">最高节省 74%+3 个月免费</strong>（以官网页面为准，促销经常变动）。</p>
+    </div>
+
+    <!-- How to buy -->
+    <div class="bg-slate-900 rounded-3xl p-6 sm:p-8 mb-10 text-white">
+      <p class="text-lg font-bold">How to buy</p>
+      <p class="text-sm text-slate-300 mt-2 leading-relaxed">使用本文链接购买 NordVPN — 通过本文链接下单可享受官网当前最大优惠力度。</p>
+      <a href={nordvpnLink} rel="noopener sponsored" class="inline-block mt-5 bg-blue-600 text-white font-bold text-sm sm:text-base px-6 py-3 rounded-full hover:bg-blue-500">使用本文链接购买 NordVPN →</a>
+    </div>
+
+    <!-- Who it's not for -->
+    <div class="prose prose-slate max-w-none mb-10">
+      <h2 class="text-2xl font-bold text-slate-900">Who it's not for</h2>
+      <p class="text-slate-700 leading-relaxed">If you need unlimited simultaneous connections, Surfshark offers that instead (we're reviewing it separately). And if you only ever work from one laptop on trusted home Wi-Fi, any solid VPN will do — NordVPN earns its keep when you're moving between networks.</p>
+    </div>
+
+    <!-- Bottom line -->
+    <div class="prose prose-slate max-w-none mb-10">
+      <h2 class="text-2xl font-bold text-slate-900">Bottom line</h2>
+      <p class="text-slate-700 leading-relaxed">For a nomad carrying two or three devices across airports and cafés, NordVPN's 10-device cover, obfuscated servers, and audited no-logs policy make it the straightforward pick — and Basic is the plan we'd buy. <a href={nordvpnLink} rel="noopener sponsored" class="text-blue-600 font-semibold hover:underline">使用本文链接购买 NordVPN →</a></p>
+    </div>
+
+    <!-- NordPass -->
+    <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 mb-10 shadow-sm">
+      <p class="font-bold text-slate-900">Pairing a VPN with a password manager?</p>
+      <p class="text-sm text-slate-700 leading-relaxed mt-2">NordPass is included in NordVPN's Complete and Complete Max plans, and also available standalone. <a href={nordpassLink} rel="noopener sponsored" class="text-blue-600 font-semibold hover:underline">Try NordPass →</a></p>
+    </div>
+
+    <!-- Disclosure -->
+    <div class="border-t border-slate-200 pt-6">
+      <p class="text-xs text-slate-500 leading-relaxed">Disclosure: NomadMatrix may earn a commission if you sign up through our link, at no extra cost to you. That doesn't change what we recommend — the review above is written the same way whether or not a tool has a partner link. See our full <a href="/disclosure" class="text-blue-600 hover:underline">Affiliate &amp; Advertising Disclosure</a>.</p>
+    </div>
+  </div>
+</Layout>
