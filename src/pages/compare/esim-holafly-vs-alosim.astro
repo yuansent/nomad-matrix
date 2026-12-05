@@ -1,0 +1,172 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const pageTitle = 'Holafly vs aloSIM: Which Travel eSIM Fits Your Nomad Trip?';
+const pageDesc = 'Holafly unlimited data vs aloSIM pay-per-package eSIMs compared for digital nomads: coverage, data model, and who each one fits — plus how to install before you fly.';
+
+const pageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": pageTitle,
+  "description": pageDesc,
+  "mainEntity": {
+    "@type": "Article",
+    "headline": pageTitle,
+    "about": [
+      { "@type": "Product", "name": "Holafly" },
+      { "@type": "Product", "name": "aloSIM" }
+    ]
+  }
+};
+
+const holaflyLink = 'https://holafly.sjv.io/c/8333045/2006335/24764';
+const alosimLink = 'https://alosim.com/?_ef_transaction_id=&oid=9&affid=1913';
+---
+
+<Layout title={pageTitle} description={pageDesc} schema={pageSchema}>
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <!-- Breadcrumbs -->
+    <nav class="flex text-xs text-slate-500 mb-6 space-x-2">
+      <a href="/" class="hover:text-blue-600">Home</a>
+      <span>/</span>
+      <a href="/#compare-section" class="hover:text-blue-600">Compare</a>
+      <span>/</span>
+      <span class="text-slate-800 font-semibold">Holafly vs aloSIM</span>
+    </nav>
+
+    <!-- Header -->
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <h1 class="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+        Holafly vs aloSIM: Which Travel eSIM Fits Your Nomad Trip?
+      </h1>
+      <p class="text-sm sm:text-base text-slate-600 mt-3">
+        You land, and before the Wi-Fi password, before the taxi queue, you need data. Both of these are eSIMs you install before you fly — no physical SIM, no airport kiosk, no roaming bill. The difference is how you pay for data: Holafly sells unlimited data by trip length, aloSIM sells fixed data packages by size. Pick the model that matches how you actually use your phone.
+      </p>
+      <p class="text-xs text-slate-400 mt-3">
+        Prices checked December 2026 — promos change often, confirm current pricing on each provider's site before you buy. Coverage and plan details change too.
+      </p>
+    </div>
+
+    <!-- At a glance -->
+    <div class="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm mb-12">
+      <div class="grid grid-cols-3 bg-slate-900 text-white p-4 sm:p-6 text-sm font-bold items-center">
+        <div class="text-slate-400 text-xs uppercase tracking-wider">At a glance</div>
+        <div class="text-center text-base sm:text-lg">Holafly</div>
+        <div class="text-center text-base sm:text-lg">aloSIM</div>
+      </div>
+
+      <div class="divide-y divide-slate-100 text-xs sm:text-sm">
+        <div class="grid grid-cols-3 p-4 items-center">
+          <div class="font-semibold text-slate-500">Data model</div>
+          <div class="text-center text-slate-800 font-medium px-2">Unlimited data for the trip length you choose</div>
+          <div class="text-center text-slate-800 font-medium px-2">Fixed data packages — pay for the GB you need</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center bg-slate-50/50">
+          <div class="font-semibold text-slate-500">Coverage</div>
+          <div class="text-center text-slate-800 px-2">Works across most nomad destinations</div>
+          <div class="text-center text-slate-800 px-2">200+ destinations</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center">
+          <div class="font-semibold text-slate-500">Starting price</div>
+          <div class="text-center text-slate-800 px-2">Priced per trip (days of unlimited data) — check current pricing on Holafly's site</div>
+          <div class="text-center text-slate-800 font-medium px-2">From $3.50 for 1 GB / 7 days</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center bg-slate-50/50">
+          <div class="font-semibold text-slate-500">Best for</div>
+          <div class="text-center text-slate-800 px-2">Heavy data use — video calls, hotspots, streaming</div>
+          <div class="text-center text-slate-800 px-2">Light use and short trips — maps, messaging, email</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center">
+          <div class="font-semibold text-slate-500">Setup</div>
+          <div class="text-center text-slate-800 px-2">Install in the app before you fly; connects when you land</div>
+          <div class="text-center text-slate-800 px-2">Install in the app before you fly; connects when you land</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center bg-slate-50/50">
+          <div class="font-semibold text-slate-500">Extras</div>
+          <div class="text-center text-slate-800 px-2">Discount code NOMADMATRIX at checkout</div>
+          <div class="text-center text-slate-800 px-2">Free international phone number included via Hushed</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center">
+          <div class="font-semibold text-slate-500">What to watch</div>
+          <div class="text-center text-slate-800 px-2">Unlimited costs more if you barely use data</div>
+          <div class="text-center text-slate-800 px-2">When the package runs out, you top up or buy a new one</div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-3 p-4 bg-slate-100 border-t border-slate-200 text-center text-xs font-bold">
+        <div class="text-slate-500">Get it</div>
+        <div>
+          <a href={holaflyLink} rel="noopener sponsored" class="text-teal-700 hover:underline">Get Holafly →</a>
+        </div>
+        <div>
+          <a href={alosimLink} rel="noopener sponsored" class="text-blue-600 hover:underline">Get aloSIM →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Editorial -->
+    <div class="bg-white rounded-3xl border border-slate-200 p-8 shadow-sm space-y-8 mb-12">
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">The one decision: unlimited or pay-per-GB</h2>
+        <p class="text-sm text-slate-700 leading-relaxed">
+          Everything else about these two is similar — both install in minutes, both connect the moment you land, both spare you the airport SIM kiosk. So the choice comes down to how much data you actually burn. If your phone is your office hotspot, if you take video calls from cafés, if you stream on long bus rides, the meter is always running and unlimited is the honest pick. If your phone is maps, messaging, and the occasional email, you will pay for data you never touch on an unlimited plan — a small package is the cheaper truth.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">Holafly: for heavy data and long stays</h2>
+        <p class="text-sm text-slate-700 leading-relaxed">
+          Holafly's pitch is simple — one price, no counting gigabytes. That matters most on longer stays, where a fixed package would need topping up every few days, and on work days, where a single video call can eat a gigabyte before lunch. Use code NOMADMATRIX at checkout. The trade-off is the floor: if you land, connect to café Wi-Fi all day, and barely touch mobile data, you paid for unlimited and used almost none of it.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">aloSIM: for light use and tight budgets</h2>
+        <p class="text-sm text-slate-700 leading-relaxed">
+          aloSIM sells data the way you buy anything else — pick a country, pick a package size, pay for exactly that. Plans start at $3.50 for 1 GB over 7 days, and the range covers 200+ destinations, so a short hop costs a few dollars instead of a full unlimited plan. The eSIM stays on your phone, so the same destination on a future trip reuses it. Every plan also includes a free international phone number through Hushed, aloSIM's sister app, for calling and texting. The trade-off is the ceiling: run out of data mid-trip and you are topping up or buying a new package.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">How to set either one up</h2>
+        <ol class="list-decimal pl-6 space-y-2 text-sm text-slate-700 leading-relaxed">
+          <li>Check your phone supports eSIM — most phones from the last few years do; both providers have a device checker on their site.</li>
+          <li>Buy the plan for your destination before you travel — Holafly by trip length, aloSIM by package size.</li>
+          <li>Install the eSIM in a few taps while you still have Wi-Fi at home. It sits inactive until you arrive.</li>
+          <li>When you land, turn the eSIM line on. It connects to a local network automatically — no Wi-Fi hunt, no roaming charges.</li>
+        </ol>
+      </section>
+    </div>
+
+    <!-- CTA boxes -->
+    <div class="grid sm:grid-cols-2 gap-6 mb-10">
+      <div class="bg-teal-600 rounded-3xl p-6 sm:p-8 text-white shadow-sm">
+        <p class="text-lg font-bold">Get Holafly</p>
+        <p class="text-sm text-teal-100 mt-2 leading-relaxed">Unlimited data for your whole trip. Use code NOMADMATRIX at checkout.</p>
+        <a href={holaflyLink} rel="noopener sponsored" class="inline-block mt-5 bg-white text-teal-700 font-bold text-sm sm:text-base px-6 py-3 rounded-full hover:bg-teal-50">Get Holafly →</a>
+      </div>
+      <div class="bg-blue-600 rounded-3xl p-6 sm:p-8 text-white shadow-sm">
+        <p class="text-lg font-bold">Get aloSIM</p>
+        <p class="text-sm text-blue-100 mt-2 leading-relaxed">Data packages from $3.50 for 1 GB / 7 days — pay only for what you need.</p>
+        <a href={alosimLink} rel="noopener sponsored" class="inline-block mt-5 bg-white text-blue-700 font-bold text-sm sm:text-base px-6 py-3 rounded-full hover:bg-blue-50">Get aloSIM →</a>
+      </div>
+    </div>
+
+    <!-- Bottom line -->
+    <div class="prose prose-slate max-w-none mb-10">
+      <h2 class="text-2xl font-bold text-slate-900">Bottom line</h2>
+      <p class="text-slate-700 leading-relaxed">Heavy user or long stay — Holafly, and stop thinking about data. Light user or short trip — aloSIM, and keep the few dollars. Either way, install before you fly; the whole point is landing already connected. We are also reviewing Saily and Airalo — this page will grow when those reviews land.</p>
+    </div>
+
+    <!-- Disclosure -->
+    <div class="border-t border-slate-200 pt-6">
+      <p class="text-xs text-slate-500 leading-relaxed">Disclosure: NomadMatrix may earn a commission if you sign up through our links, at no extra cost to you. That doesn't change what we recommend — the comparison above is written the same way whether or not a tool has a partner link. See our full <a href="/disclosure" class="text-blue-600 hover:underline">Affiliate &amp; Advertising Disclosure</a>.</p>
+    </div>
+  </div>
+</Layout>
