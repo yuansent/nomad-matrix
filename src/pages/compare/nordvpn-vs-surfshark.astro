@@ -1,0 +1,222 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const pageTitle = 'NordVPN vs Surfshark: Which VPN for Digital Nomads? (2026)';
+const pageDesc = 'NordVPN vs Surfshark compared for digital nomads: price, device limits, server networks, obfuscation for restricted networks, audits, and who each VPN fits.';
+
+const pageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": pageTitle,
+  "description": pageDesc,
+  "mainEntity": {
+    "@type": "Article",
+    "headline": pageTitle,
+    "about": [
+      { "@type": "Product", "name": "NordVPN" },
+      { "@type": "Product", "name": "Surfshark" }
+    ]
+  }
+};
+
+const nordvpnLink = 'https://go.nordvpn.net/aff_c?offer_id=15&aff_id=162492';
+const surfsharkLink = 'https://get.surfshark.net/aff_c?offer_id=2065&aff_id=51896';
+---
+
+<Layout title={pageTitle} description={pageDesc} schema={pageSchema}>
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <!-- Breadcrumbs -->
+    <nav class="flex text-xs text-slate-500 mb-6 space-x-2">
+      <a href="/" class="hover:text-blue-600">Home</a>
+      <span>/</span>
+      <a href="/#compare-section" class="hover:text-blue-600">Compare</a>
+      <span>/</span>
+      <span class="text-slate-800 font-semibold">NordVPN vs Surfshark</span>
+    </nav>
+
+    <!-- Header -->
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <h1 class="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+        NordVPN vs Surfshark: Which VPN for Digital Nomads? (2026)
+      </h1>
+      <p class="text-sm sm:text-base text-slate-600 mt-3">
+        NordVPN and Surfshark are the two VPNs nomads shortlist most — and the choice is simpler than the marketing suggests. Surfshark is the budget pick: cheaper long-term plans and unlimited devices on one account. NordVPN is the premium pick: a much larger country network, obfuscated servers built for networks that block VPNs, and a longer audit track record. This page compares them on price, devices, servers, and restricted-network usability so you can pick by how you travel, not by brand.
+      </p>
+      <p class="text-xs text-slate-400 mt-3">
+        Prices checked 2026-12-12 — long-term plan pricing; promos change often, confirm current pricing on each provider's site before you buy. Affiliate disclosure: NomadMatrix earns a commission if you buy through the links on this page, at no extra cost to you.
+      </p>
+    </div>
+
+    <!-- At a glance -->
+    <div class="bg-white rounded-3xl border border-slate-200 overflow-hidden shadow-sm mb-12">
+      <div class="grid grid-cols-3 bg-slate-900 text-white p-4 sm:p-6 text-sm font-bold items-center">
+        <div class="text-slate-400 text-xs uppercase tracking-wider">At a glance</div>
+        <div class="text-center text-base sm:text-lg">NordVPN</div>
+        <div class="text-center text-base sm:text-lg">Surfshark</div>
+      </div>
+
+      <div class="divide-y divide-slate-100 text-xs sm:text-sm">
+        <div class="grid grid-cols-3 p-4 items-center">
+          <div class="font-semibold text-slate-500">Starting price</div>
+          <div class="text-center text-slate-800 px-2">Basic from about $3.49/month on a 2-year plan ($14.99 month-to-month)</div>
+          <div class="text-center text-slate-800 px-2">Starter from about $2.49/month on a 2-year plan</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center bg-slate-50/50">
+          <div class="font-semibold text-slate-500">Plans</div>
+          <div class="text-center text-slate-800 px-2">Basic (recommended), Complete, Complete Max</div>
+          <div class="text-center text-slate-800 px-2">Starter, One (adds antivirus + breach alerts), One+ (adds data removal)</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center">
+          <div class="font-semibold text-slate-500">Devices per account</div>
+          <div class="text-center text-slate-800 px-2">10 simultaneous connections</div>
+          <div class="text-center text-slate-800 px-2">Unlimited simultaneous connections</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center bg-slate-50/50">
+          <div class="font-semibold text-slate-500">Server network</div>
+          <div class="text-center text-slate-800 px-2">Thousands of servers in around 140 countries</div>
+          <div class="text-center text-slate-800 px-2">4,500+ servers in 100 countries, all 10 Gbps and RAM-only</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center">
+          <div class="font-semibold text-slate-500">Restricted networks</div>
+          <div class="text-center text-slate-800 px-2">Obfuscated servers + NordWhisper protocol, built for networks that detect and block VPN traffic</div>
+          <div class="text-center text-slate-800 px-2">NoBorders mode + obfuscated servers; OpenVPN connections are obfuscated automatically</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center bg-slate-50/50">
+          <div class="font-semibold text-slate-500">Protocols</div>
+          <div class="text-center text-slate-800 px-2">NordWhisper and standard VPN protocols; kill switch and Threat Protection included</div>
+          <div class="text-center text-slate-800 px-2">WireGuard, OpenVPN, IKEv2; kill switch and Bypasser split tunneling included</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center">
+          <div class="font-semibold text-slate-500">No-logs audit</div>
+          <div class="text-center text-slate-800 px-2">No-logs policy audited multiple times by independent firms</div>
+          <div class="text-center text-slate-800 px-2">No-logs policy independently verified by Deloitte (2023 and 2025); Netherlands jurisdiction</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center bg-slate-50/50">
+          <div class="font-semibold text-slate-500">Money-back guarantee</div>
+          <div class="text-center text-slate-800 px-2">30 days</div>
+          <div class="text-center text-slate-800 px-2">30 days</div>
+        </div>
+
+        <div class="grid grid-cols-3 p-4 items-center">
+          <div class="font-semibold text-slate-500">Best for</div>
+          <div class="text-center text-slate-800 px-2">Premium pick: biggest country network, restricted-network tools, audited track record</div>
+          <div class="text-center text-slate-800 px-2">Budget pick: lowest long-term price, unlimited devices for you or a household</div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-3 p-4 bg-slate-100 border-t border-slate-200 text-center text-xs font-bold">
+        <div class="text-slate-500">Get it</div>
+        <div>
+          <a href={nordvpnLink} target="_blank" rel="noopener sponsored" class="text-blue-600 hover:underline">Get NordVPN →</a>
+        </div>
+        <div>
+          <a href={surfsharkLink} target="_blank" rel="noopener sponsored" class="text-teal-700 hover:underline">Get Surfshark →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Editorial -->
+    <div class="bg-white rounded-3xl border border-slate-200 p-8 shadow-sm space-y-8 mb-12">
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">The short answer</h2>
+        <ul class="list-disc pl-6 space-y-2 text-sm text-slate-700 leading-relaxed">
+          <li><strong>Lowest price and unlimited devices:</strong> Surfshark Starter — from about $2.49/month on a 2-year plan, and one account covers every device you own (or your whole household).</li>
+          <li><strong>Bigger network and restricted-network tools:</strong> NordVPN Basic — from about $3.49/month on a 2-year plan, servers in around 140 countries, obfuscated servers and the NordWhisper protocol for networks that block VPNs. Basic is the plan we recommend; Complete and Complete Max add antivirus, a password manager, and storage most nomads don't need from their VPN.</li>
+          <li><strong>Either way:</strong> both have audited no-logs policies, kill switches, and 30-day money-back guarantees — so the real decision is price and devices versus network size and track record.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">Price, side by side</h2>
+        <p class="text-sm text-slate-700 leading-relaxed">
+          NordVPN Basic: from about $3.49/month on a 2-year plan, $14.99 month-to-month. Complete from about $4.49/month and Complete Max from about $7.49/month on 2-year plans. Current offer on NordVPN's site: <strong class="text-slate-900">最高节省 74%+3 个月免费</strong>（以官网页面为准，促销经常变动）。
+        </p>
+        <p class="text-sm text-slate-700 leading-relaxed mt-3">
+          Surfshark Starter: from about $2.49/month on a 2-year plan. One from about $2.79/month adds antivirus and breach alerts; One+ from about $4.49/month adds personal-data removal. Surfshark's displayed prices vary with promotions, so confirm the checkout total before you pay.
+        </p>
+        <p class="text-sm text-slate-700 leading-relaxed mt-3">
+          On both, the headline monthly price is the long-term introductory rate, billed upfront — renewal pricing is higher. If you only need a VPN for one short trip, compare the month-to-month price and the 30-day money-back window instead of the 2-year headline.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">Devices, servers, and speed</h2>
+        <ul class="list-disc pl-6 space-y-2 text-sm text-slate-700 leading-relaxed">
+          <li><strong>Devices:</strong> Surfshark wins outright — unlimited simultaneous connections versus NordVPN's 10. Ten is plenty for one nomad's laptop, phone, and tablet; unlimited matters if you share one account across a household or carry a lot of gear.</li>
+          <li><strong>Server network:</strong> NordVPN covers around 140 countries; Surfshark covers 100 with 4,500+ servers, all 10 Gbps and RAM-only. More countries means a closer server — and an easier time reaching home-country banking, work tools, and streaming libraries — in more of the places nomads actually land.</li>
+          <li><strong>Speed:</strong> both are fast enough for video calls and streaming on a decent connection; in practice your café Wi-Fi will be the bottleneck long before either VPN is. Surfshark runs WireGuard, OpenVPN, and IKEv2; NordVPN adds its NordWhisper protocol for restrictive networks.</li>
+          <li><strong>Streaming:</strong> both market servers for streaming and accessing home-country libraries abroad; NordVPN's larger country list gives it more fallback options when a library blocks a server range.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">Restricted networks and China usability</h2>
+        <p class="text-sm text-slate-700 leading-relaxed">
+          Both are built for networks that try to block VPNs. NordVPN offers obfuscated servers and the NordWhisper protocol, designed for corporate, campus, and hotel networks that detect VPN traffic. Surfshark's NoBorders mode detects severe network restrictions and surfaces the servers most likely to stay connected, and its OpenVPN connections are obfuscated automatically.
+        </p>
+        <p class="text-sm text-slate-700 leading-relaxed mt-3">
+          For China specifically, be realistic about both: Surfshark itself says it cannot guarantee flawless access at all times and recommends setting the VPN up before you arrive, with NoBorders mode and OpenVPN as the tools to try. The same advice applies to NordVPN — install and sign in before you travel, because app stores and provider websites may not be reachable once you're there. Our step-by-step for Chinese users is in the <a href="/vpn/nordvpn/" class="text-blue-600 font-semibold hover:underline">NordVPN 中国用户指南</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">Privacy and audits</h2>
+        <ul class="list-disc pl-6 space-y-2 text-sm text-slate-700 leading-relaxed">
+          <li><strong>NordVPN:</strong> no-logs policy audited multiple times by independent firms — the longer track record of the two.</li>
+          <li><strong>Surfshark:</strong> no-logs policy independently verified by Deloitte in 2023 and 2025, RAM-only servers, and Netherlands jurisdiction. Surfshark also offers 24/7 live customer support.</li>
+          <li>Neither audit makes a VPN anonymous against a determined adversary — it means the "we don't log" claim has been checked by someone other than the marketing team.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">The catch on each</h2>
+        <ul class="list-disc pl-6 space-y-2 text-sm text-slate-700 leading-relaxed">
+          <li>NordVPN caps you at 10 simultaneous devices and costs more, especially month-to-month; the useful extras sit in higher tiers you may not need.</li>
+          <li>Surfshark's network is smaller (100 countries), its displayed prices shift with promotions, and the cheapest headline rate requires committing to a 2-year plan.</li>
+          <li>Both renew at higher prices than the introductory rate — set a reminder before the first term ends.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900 mb-3">Who should pick which</h2>
+        <ol class="list-decimal pl-6 space-y-2 text-sm text-slate-700 leading-relaxed">
+          <li><strong>Budget first, many devices, or sharing with a household → Surfshark Starter.</strong> The cheapest long-term price here and no device counting, ever.</li>
+          <li><strong>Moving between countries and networks, want the biggest server map and restricted-network tools → NordVPN Basic.</strong> Ten devices is enough for one nomad, and Basic is the plan we'd buy.</li>
+          <li><strong>Not sure → use the 30-day money-back guarantee.</strong> Both offer one; test on the networks you actually work from, then keep the one that stays connected.</li>
+        </ol>
+      </section>
+    </div>
+
+    <!-- CTA boxes -->
+    <div class="grid sm:grid-cols-2 gap-6 mb-10">
+      <div class="bg-blue-600 rounded-3xl p-6 sm:p-8 text-white shadow-sm">
+        <p class="text-lg font-bold">使用本文链接购买 NordVPN</p>
+        <p class="text-sm text-blue-100 mt-2 leading-relaxed">通过本文链接下单可享受官网当前最大优惠力度：最高节省 74%+3 个月免费（以官网页面为准）。Basic is the plan we recommend, from about $3.49/month on a 2-year plan, with a 30-day money-back guarantee.</p>
+        <a href={nordvpnLink} target="_blank" rel="noopener sponsored" class="inline-block mt-5 bg-white text-blue-700 font-bold text-sm sm:text-base px-6 py-3 rounded-full hover:bg-blue-50">使用本文链接购买 NordVPN →</a>
+      </div>
+      <div class="bg-teal-600 rounded-3xl p-6 sm:p-8 text-white shadow-sm">
+        <p class="text-lg font-bold">Get Surfshark</p>
+        <p class="text-sm text-teal-100 mt-2 leading-relaxed">Starter from about $2.49/month on a 2-year plan, unlimited devices on one account, 4,500+ servers in 100 countries, and a 30-day money-back guarantee.</p>
+        <a href={surfsharkLink} target="_blank" rel="noopener sponsored" class="inline-block mt-5 bg-white text-teal-700 font-bold text-sm sm:text-base px-6 py-3 rounded-full hover:bg-teal-50">Get Surfshark →</a>
+      </div>
+    </div>
+
+    <!-- Bottom line -->
+    <div class="prose prose-slate max-w-none mb-10">
+      <h2 class="text-2xl font-bold text-slate-900">Bottom line</h2>
+      <p class="text-slate-700 leading-relaxed">Budget and unlimited devices — Surfshark Starter. Bigger country network, restricted-network tools, and the longer audit record — NordVPN Basic. Both have 30-day money-back guarantees, so test on your real networks before the window closes. Confirm current pricing on the provider's page before you buy. Last checked: 2026-12-12.</p>
+    </div>
+
+    <!-- Disclosure -->
+    <div class="border-t border-slate-200 pt-6">
+      <p class="text-xs text-slate-500 leading-relaxed">Disclosure: NomadMatrix may earn a commission if you sign up through our links, at no extra cost to you. That doesn't change what we recommend — the comparison above is written the same way whether or not a tool has a partner link. See our full <a href="/disclosure" class="text-blue-600 hover:underline">Affiliate &amp; Advertising Disclosure</a>.</p>
+    </div>
+  </div>
+</Layout>
