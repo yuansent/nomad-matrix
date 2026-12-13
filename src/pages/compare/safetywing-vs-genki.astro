@@ -21,6 +21,8 @@ const pageSchema = {
 
 const safetywingLink = 'https://safetywing.com/nomad-insurance?referenceID=26636290&utm_source=26636290&utm_medium=Ambassador';
 const genkiLink = 'https://genki.world/with/nomadmatrixio';
+const genkiTravelerLink = 'https://genki.world/products/traveler?with=nomadmatrixio';
+const genkiNativeLink = 'https://genki.world/products/native?with=nomadmatrixio';
 ---
 
 <Layout title={pageTitle} description={pageDesc} schema={pageSchema}>
@@ -40,7 +42,7 @@ const genkiLink = 'https://genki.world/with/nomadmatrixio';
         SafetyWing vs Genki: Nomad Insurance Compared (2026)
       </h1>
       <p class="text-sm sm:text-base text-slate-600 mt-3">
-        SafetyWing and Genki are the two names digital nomads mention most when insurance comes up — and they solve different problems. SafetyWing Essential is the cheapest way to cover emergencies while you keep moving. Genki costs more and covers more: higher limits, outpatient visits, and — on Native — a plan you can keep for years instead of months. This page compares them on price, limits, and what each one actually pays for, so you can pick by trip length, not by brand.
+        SafetyWing and Genki are the two names digital nomads mention most when insurance comes up — and they solve different problems. SafetyWing Essential is the cheapest way to cover emergencies while you keep moving. Genki Native costs more and covers more: higher limits, outpatient visits, and — on Native — a plan you can keep for years instead of months. This page compares them on price, limits, and what each one actually pays for, so you can pick by trip length, not by brand.
       </p>
       <p class="text-xs text-slate-400 mt-3">
         Prices checked 2026-12-13 — starting prices for the youngest age bands; confirm current pricing on each provider's site before you buy. Affiliate disclosure: NomadMatrix earns a commission if you buy through the links on this page, at no extra cost to you.
@@ -93,9 +95,9 @@ const genkiLink = 'https://genki.world/with/nomadmatrixio';
         </div>
 
         <div class="grid grid-cols-3 p-4 items-center">
-          <div class="font-semibold text-slate-500">Routine doctor visits</div>
+          <div class="font-semibold text-slate-500">Doctor visits</div>
           <div class="text-center text-slate-800 px-2">Essential no; Complete yes</div>
-          <div class="text-center text-slate-800 px-2">Traveler no; Native yes (Basic partly, Premium broader)</div>
+          <div class="text-center text-slate-800 px-2">Traveler yes for new illnesses and injuries (no preventive check-ups); Native yes (Basic partly, Premium broader)</div>
         </div>
 
         <div class="grid grid-cols-3 p-4 items-center bg-slate-50/50">
@@ -140,8 +142,8 @@ const genkiLink = 'https://genki.world/with/nomadmatrixio';
         <h2 class="text-2xl font-bold text-slate-900 mb-3">The short answer</h2>
         <ul class="list-disc pl-6 space-y-2 text-sm text-slate-700 leading-relaxed">
           <li><strong>Travelling for a few weeks or months and want the cheapest emergency cover:</strong> SafetyWing Essential — $62.72 per 4 weeks (ages 10–39), $250,000 limit, no deductible on approved medical claims.</li>
-          <li><strong>Staying abroad 1–12 months and want a higher limit plus direct hospital billing:</strong> Genki Traveler — from about €52.50 a month, €1,000,000 limit, €50 deductible per outpatient case.</li>
-          <li><strong>Living abroad long-term with no home base, and you want routine doctor visits covered:</strong> Genki Native — from about €189 a month (Basic, age 24, no deductible; €135 with a €1,000 deductible), no end date, health questions at signup.</li>
+          <li><strong>Staying abroad 1–12 months and want a higher limit plus outpatient doctor visits:</strong> Genki Traveler — from about €52.50 a month, €1,000,000 limit, €50 deductible per outpatient case. Hospital stays are billed directly via the 24/7 emergency assistance line; outpatient care is pay-first, then reimbursed. Cancel anytime after the first month, with unused days refunded.</li>
+          <li><strong>Living abroad long-term with no home base, and you want routine doctor visits covered:</strong> Genki Native — from about €189 a month (Basic, age 24, no deductible; €171 with a €500 deductible; €156 with a €1,000 deductible), no end date, health questions at signup. Hospital stays are never subject to the deductible, and you can cancel anytime after the first month.</li>
           <li><strong>Want routine care and mental health cover on a SafetyWing plan:</strong> SafetyWing Complete — $177.50 a month (ages 18–39), $1.5 million annual limit, on a 12-month contract.</li>
         </ul>
       </section>
@@ -152,7 +154,7 @@ const genkiLink = 'https://genki.world/with/nomadmatrixio';
           SafetyWing Essential: $62.72 / 4 weeks (ages 10–39). Complete: $177.50 / month (ages 18–39). Prices rise with age; US cover costs extra on Essential.
         </p>
         <p class="text-sm text-slate-700 leading-relaxed mt-3">
-          Genki Traveler: from about €52.50 / month (under 30, worldwide with USA/Canada limited to emergencies in the first 7 days; full USA/Canada cover is an optional upgrade, about €98.10 / month under 30). Genki Native Basic: from about €189 / month (age 24, no deductible; €135 with a €1,000 deductible); Premium from about €285 / month (age 24, no deductible). Native is priced by age, deductible and health questions, with worldwide cover and limited USA cover; prices rise with age.
+          Genki Traveler: from about €52.50 / month (under 30, worldwide with USA/Canada limited to emergencies in the first 7 days; full USA/Canada cover is an optional upgrade, about €98.10 / month under 30). Genki Native Basic: from about €189 / month (age 24, no deductible; €171 with a €500 deductible; €156 with a €1,000 deductible); Premium from about €285 / month (age 24, no deductible). Native is priced by age, deductible and health questions, with worldwide cover and limited USA cover; prices rise with age.
         </p>
       </section>
 
@@ -160,7 +162,9 @@ const genkiLink = 'https://genki.world/with/nomadmatrixio';
         <h2 class="text-2xl font-bold text-slate-900 mb-3">What each one actually covers</h2>
         <ul class="list-disc pl-6 space-y-2 text-sm text-slate-700 leading-relaxed">
           <li><strong>Emergencies abroad:</strong> both cover unexpected illness, accidents, hospital stays, and emergency evacuation.</li>
-          <li><strong>Everyday doctor visits:</strong> SafetyWing Essential does not; Genki Native does; Genki Traveler does not (it is travel health insurance, not a full health plan); SafetyWing Complete does.</li>
+          <li><strong>Doctor visits:</strong> SafetyWing Essential does not cover routine visits; SafetyWing Complete does. Genki Traveler covers outpatient doctor visits and hospital treatment for new illnesses and injuries, but not preventive check-ups. Genki Native covers routine care (Basic partly, Premium broader).</li>
+          <li><strong>Paying the bill:</strong> on Genki, direct billing applies to hospital stays arranged through the 24/7 emergency assistance line; outpatient treatment is pay-first, then reimbursed.</li>
+          <li><strong>Waiting periods and starting abroad:</strong> Genki Native has waiting periods — 6 months for mental health, 3 months for check-ups, vaccinations and basic dental (Premium), 12 months for maternity and major dental (Premium). If you start Genki Traveler while already abroad with no prior cover, only emergencies are covered for the first 14 days.</li>
           <li><strong>Mental health:</strong> SafetyWing Essential no, Complete yes; Genki Traveler no, Native Basic hospital stays only, Native Premium therapy and psychiatry.</li>
           <li><strong>Trip problems (cancellation, lost luggage, delays):</strong> SafetyWing includes travel benefits; Genki does not — it is health insurance only.</li>
           <li><strong>Pre-existing conditions:</strong> neither Traveler plan covers them; Genki Native may accept them after medical review at signup.</li>
@@ -196,7 +200,8 @@ const genkiLink = 'https://genki.world/with/nomadmatrixio';
       <div class="bg-emerald-600 rounded-3xl p-6 sm:p-8 text-white shadow-sm">
         <p class="text-lg font-bold">Get Genki</p>
         <p class="text-sm text-emerald-100 mt-2 leading-relaxed">Traveler from about €52.50 a month, or Native from about €189 a month for long-term cover with no end date.</p>
-        <a href={genkiLink} target="_blank" rel="noopener sponsored" class="inline-block mt-5 bg-white text-emerald-700 font-bold text-sm sm:text-base px-6 py-3 rounded-full hover:bg-emerald-50">Get Genki →</a>
+        <a href={genkiTravelerLink} target="_blank" rel="noopener sponsored" class="inline-block mt-5 bg-white text-emerald-700 font-bold text-sm sm:text-base px-6 py-3 rounded-full hover:bg-emerald-50">Genki Traveler →</a>
+        <a href={genkiNativeLink} target="_blank" rel="noopener sponsored" class="inline-block mt-5 ml-2 bg-emerald-700 text-white font-bold text-sm sm:text-base px-6 py-3 rounded-full hover:bg-emerald-800">Genki Native →</a>
       </div>
     </div>
 
