@@ -5,14 +5,14 @@
   "flag": "🇪🇸",
   "region": "Europe",
   "visa_name": "Spain Digital Nomad Visa (Ley de Startups)",
-  "min_monthly_income_usd": 3210,
-  "min_monthly_income_local": "€2,849/mo (200% of minimum wage, annualised; consulate monthly figure €2,442; resets each January)",
+  "min_monthly_income_usd": 3050,
+  "min_monthly_income_local": "€2,849/mo ≈ $3,050 (formula: 200% of SMI; 2026 SMI €1,221 x 14 payments = consulate figure €2,442/mo, annualised to 12 months; resets each January)",
   "duration_months": 12,
   "renewable": true,
   "max_stay_years": 5,
   "schengen_access": true,
   "tax_rate_percent": 24,
-  "tax_notes": "Special Beckham Law regime applies: flat 24% tax rate up to €600,000 for up to 5 years.",
+  "tax_notes": "Optional Beckham Law regime (not automatic): flat 24% up to €600,000, 47% above, for the year of arrival + 5 years; requires non-tax-resident status for the prior 5 years.",
   "application_fee_usd": 90,
   "processing_time_weeks": "3-6 weeks",
   "avg_monthly_living_cost_usd": 1800,
@@ -30,7 +30,8 @@
    "Madrid",
    "Valencia",
    "Malaga"
-  ]
+  ],
+  "last_reviewed": "2026-12-19"
  },
  {
   "id": "portugal",
@@ -72,7 +73,7 @@
   "region": "Asia",
   "visa_name": "Destination Thailand Visa (DTV)",
   "min_monthly_income_usd": 0,
-  "min_monthly_income_local": "500,000 THB (~$14,000 USD bank savings)",
+  "min_monthly_income_local": "500,000 THB savings (~$14,000; last 3 months bank statements, no income threshold). 5-year visa validity; 180-day stay per entry, extendable once",
   "duration_months": 60,
   "renewable": true,
   "max_stay_years": 5,
@@ -85,17 +86,21 @@
   "internet_speed_mbps": 150,
   "official_source_url": "https://www.thaievisa.go.th/",
   "key_requirements": [
-   "Proof of 500,000 THB in bank account",
+   "Proof of 500,000 THB savings with last 3 months bank statements (no income threshold)",
    "Employment contract or freelance portfolio as a remote worker",
    "Or enrollment in Muay Thai / Thai cooking / medical treatment",
-   "Valid passport with at least 6 months validity"
+   "Valid passport with at least 6 months validity",
+   "From 2026-08-31: proof of permanent residence in the country of application",
+   "From 2026-08-31: criminal record certificate",
+   "180-day stay per entry (extendable once); 60 months is visa validity, not continuous stay"
   ],
   "top_cities": [
    "Bangkok",
    "Chiang Mai",
    "Phuket",
    "Koh Samui"
-  ]
+  ],
+  "last_reviewed": "2026-12-19"
  },
  {
   "id": "japan",
@@ -202,7 +207,7 @@
   "region": "Americas",
   "visa_name": "Mexico Temporary Resident Visa (Remote Worker)",
   "min_monthly_income_usd": 4250,
-  "min_monthly_income_local": "~$4,050–$4,650/mo (680 days of UMA; exact figure varies by consulate), or ~$68,000–$78,000 in savings (11,460 days of UMA)",
+  "min_monthly_income_local": "Formula: 680 UMA/mo = MXN 79,770.80/mo in 2026 (UMA MXN 117.31, resets each February; USD figure set by each consulate, roughly $4,200-$4,630), or savings of 11,460 UMA = MXN 1,344,372.60 average balance",
   "duration_months": 12,
   "renewable": true,
   "max_stay_years": 4,
@@ -224,7 +229,8 @@
    "Playa del Carmen",
    "Oaxaca",
    "Puerto Escondido"
-  ]
+  ],
+  "last_reviewed": "2026-12-19"
  },
  {
   "id": "costa_rica",
@@ -425,8 +431,8 @@
   "flag": "🇪🇪",
   "region": "Europe",
   "visa_name": "Estonia Digital Nomad Visa (D-Visa)",
-  "min_monthly_income_usd": 4800,
-  "min_monthly_income_local": "€4,500/mo gross income in last 6 months",
+  "min_monthly_income_usd": 4239,
+  "min_monthly_income_local": "€3,960/mo ≈ $4,239 (formula: €132/day from 2026-01-01 = 0.60 x €220 minimum subsistence; gross income, last 6 months)",
   "duration_months": 12,
   "renewable": true,
   "max_stay_years": 1.5,
@@ -449,7 +455,8 @@
    "Tallinn",
    "Tartu",
    "Parnu"
-  ]
+  ],
+  "last_reviewed": "2026-12-19"
  },
  {
   "id": "hungary",
@@ -689,7 +696,7 @@
   "region": "Americas",
   "visa_name": "Colombia Digital Nomad Visa (Visa V Nómadas Digitales)",
   "min_monthly_income_usd": 1600,
-  "min_monthly_income_local": "3x minimum legal monthly wages (COP 5,252,715/mo in 2026, ~$1,600 USD)",
+  "min_monthly_income_local": "Formula: 3x SMLMV (minimum legal monthly wage) = COP 5,252,715/mo in 2026 (2026 wage COP 1,750,905) ≈ $1,580-$1,660; resets each January",
   "duration_months": 24,
   "renewable": true,
   "max_stay_years": 2,
@@ -712,7 +719,8 @@
    "Bogota",
    "Cartagena",
    "Cali"
-  ]
+  ],
+  "last_reviewed": "2026-12-19"
  },
  {
   "id": "brazil",
@@ -1067,7 +1075,7 @@
   "region": "Asia",
   "visa_name": "Indonesia Bali Remote Worker Visa (E33G)",
   "min_monthly_income_usd": 5000,
-  "min_monthly_income_local": "$60,000 annual income ($5,000/mo)",
+  "min_monthly_income_local": "$60,000/year fixed income (annual test, ≈$5,000/mo equivalent) + $2,000 savings (last 3 months statements) + overseas employment contract",
   "duration_months": 12,
   "renewable": true,
   "max_stay_years": 2,
@@ -1081,8 +1089,8 @@
   "official_source_url": "https://evisa.imigrasi.go.id/",
   "key_requirements": [
    "Official employment contract with overseas company outside Indonesia",
-   "Bank balance showing at least $2,000 USD",
-   "Proof of $60,000 annual salary ($5,000/mo)",
+   "Bank savings of at least $2,000 (last 3 months statements)",
+   "Proof of $60,000 annual fixed income (annual test, not monthly)",
    "Passport with at least 6 months validity"
   ],
   "top_cities": [
@@ -1090,7 +1098,8 @@
    "Ubud (Bali)",
    "Uluwatu (Bali)",
    "Jakarta"
-  ]
+  ],
+  "last_reviewed": "2026-12-19"
  },
  {
   "id": "malaysia",

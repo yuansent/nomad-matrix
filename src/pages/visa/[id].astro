@@ -94,6 +94,7 @@ const faqSchema = {
             {country.min_monthly_income_usd === 0 ? "Savings" : country.min_monthly_income_usd === null ? "No minimum" : `$${country.min_monthly_income_usd.toLocaleString()}`}
           </div>
           <span class="text-[11px] text-slate-400 block mt-0.5">{country.min_monthly_income_local}</span>
+          {country.last_reviewed && <span class="text-[11px] text-slate-400 block mt-0.5">Last reviewed: {country.last_reviewed}</span>}
         </div>
 
         <div class="bg-slate-50 rounded-2xl p-4 border border-slate-100">
